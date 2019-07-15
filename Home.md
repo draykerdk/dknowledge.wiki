@@ -1,13 +1,13 @@
 Welcome to the Dknowledge wiki!
 
 
-https://steemit.com/@drayker
+Steemit: https://steemit.com/@drayker
 
-https://twitter.com/Draykerdk
+Twitter: https://twitter.com/Draykerdk
 
-https://medium.com/drayker
+Medium: https://medium.com/drayker
 
-https://www.facebook.com/DraykerCAH
+Facebook: https://www.facebook.com/DraykerCAH
 
 
 
